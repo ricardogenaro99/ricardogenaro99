@@ -22,7 +22,7 @@ Confirmaré tu reporte en un plazo de **48 horas** y trabajaré en una solución
 
 ## Buenas Prácticas de Seguridad Aplicadas
 
-- ✅ Las GitHub Actions usan versiones fijas (`actions/checkout@v4`)
+- ✅ Las GitHub Actions fijan su versión mayor (`actions/checkout@v7`)
 - ✅ Los workflows usan `[skip ci]` para evitar disparadores recursivos
 - ✅ Permisos mínimos: solo `contents: write` donde es necesario
 - ✅ Sin secretos almacenados más allá del `GITHUB_TOKEN` integrado de GitHub
